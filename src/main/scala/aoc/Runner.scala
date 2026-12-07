@@ -7,10 +7,10 @@ import cats.syntax.all.*
 import java.time.Duration
 
 object Runner extends IOApp.Simple:
-  import twentyfive._
-  val year = 2025
+  import twentysix._
+  val year = 2026
 
-  val solutionsByDay = Map(8 -> Day8)
+  val solutionsByDay = Map(1 -> Day01, 2 -> Day02)
 
   override def run: IO[Unit] =
     for

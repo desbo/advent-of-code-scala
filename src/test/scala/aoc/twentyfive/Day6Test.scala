@@ -1,4 +1,4 @@
-package twentyfive
+package aoc.twentyfive
 
 import aoc.twentyfive.Day6
 import aoc.twentyfive.Day6.Problem
